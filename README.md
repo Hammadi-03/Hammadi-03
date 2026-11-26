@@ -1,9 +1,9 @@
-# 💫 Hoi!, Welkom op mijn GitHub Profile.
-<br>🧑‍💻 a Ssftwere Developer | een softwareontwikkelaar
+# 💫 Hi! Welcome to my GitHub profile.
+<br>🧑‍💻 a Ssftwere Developer 
 <br>
 
 ## 🌐 Sociale media:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/03theinfamousquiff/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/elhammadi) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/03theinfamousquiff/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/hammadi001) 
 
 <div align="center">
   
