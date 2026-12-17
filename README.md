@@ -17,7 +17,7 @@ I’m a student at IDN Boarding School who learns by building full-stack web app
 
 ## Skills
 
-**Web:** JavaScript, TypeScript, React, Laravel, PHP, Tailwind CSS  
+**Web:** Html3, Css, bootstrap, JavaScript, TypeScript, React, Laravel, PHP, Tailwind CSS  
 **Mobile:** Flutter, Dart, Kotlin  
 **Tools:** Git, MySQL, Docker, Figma, VS Code  
 **Exploring:** Cybersecurity (Nmap, Wireshark, Burp Suite)
