@@ -2,7 +2,7 @@
 <br>🧑‍💻 a Ssftwere Developer 
 <br># Hi, I’m Hammadi 👋
 
-**Junior Software Developer** · Web & Mobile · Based in Indonesia
+**Junior Software Developer** · Web & Mobile · Based in Qatar | Indonesia
 
 I’m a student at IDN Boarding School who learns by building full-stack web apps and Flutter mobile apps. I care about clean, friendly design.
 
