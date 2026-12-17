@@ -1,6 +1,28 @@
+[PROFILE-README.md](https://github.com/user-attachments/files/36496648/PROFILE-README.md)
 # 💫 Hi! Welcome to my GitHub profile.
 <br>🧑‍💻 a Ssftwere Developer 
-<br>
+<br># Hi, I’m Hammadi 👋
+
+**Junior Software Developer** · Web & Mobile · Based in Indonesia
+
+I’m a student at IDN Boarding School who learns by building full-stack web apps and Flutter mobile apps. I care about clean, friendly design.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hammadi001)
+
+## Featured projects
+
+| Project | What it is | Built with |
+|---|---|---|
+| [Murjan AI](https://github.com/Hammadi-03/Murjan-AI) | AI chat assistant with streaming replies, login and multiple AI providers | React, Vite, Hono, MySQL |
+| [E-Library](https://github.com/Hammadi-03/E-library-project) | Library system with borrowing, returns, overdue alerts and 3 languages | Laravel, Livewire, React, Tailwind |
+
+## Skills
+
+**Web:** JavaScript, TypeScript, React, Laravel, PHP, Tailwind CSS  
+**Mobile:** Flutter, Dart, Kotlin  
+**Tools:** Git, MySQL, Docker, Figma, VS Code  
+**Exploring:** Cybersecurity (Nmap, Wireshark, Burp Suite)
+
 
 ## 🌐 Sociale media:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/03theinfamousquiff/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/hammadi001) 
